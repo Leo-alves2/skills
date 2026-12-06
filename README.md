@@ -14,6 +14,8 @@ Este repositório reúne skills no formato aberto [Agent Skills](https://agentsk
 | [skill-installation](skills/skill-installation/SKILL.md) | Para instalar, atualizar ou remover skills em um harness compatível. |
 | [harness-documentation](skills/harness-documentation/SKILL.md) | Para consultar documentação oficial atual sobre modelos, ferramentas e configuração de um harness. |
 | [security-audit](skills/security-audit/SKILL.md) | Orientação de segurança, revisão de vulnerabilidades e auditoria de código, APIs e serviços (Cloudflare). |
+| [modern-web-guidance](skills/modern-web-guidance/SKILL.md) | Boas práticas modernas da plataforma web (HTML, CSS, JS, acessibilidade, performance, segurança e WebMCP). |
+| [chrome-extensions](skills/chrome-extensions/SKILL.md) | Desenvolvimento de extensões do Chrome com Manifest V3 e publicação na Chrome Web Store. |
 
 As skills de orquestração, computer use, autoria, instalação e consulta de documentação são adaptações portáveis das rotinas utilizadas no harness Codex. Não incluem comandos ou textos específicos de um fornecedor. `safe-pause` e `sync-session` são as skills de continuidade mantidas neste repositório. A skill `orchestrate` é uma reescrita independente, inspirada no caso de uso da [skill de Rafael Quintanilha](https://github.com/rafaelquintanilha/skills/tree/master/skills/orchestrate), que é voltada ao Codex e às ferramentas de colaboração dele.
 
@@ -43,6 +45,8 @@ gemini skills install https://github.com/Leo-alves2/skills.git --path skills/ski
 gemini skills install https://github.com/Leo-alves2/skills.git --path skills/skill-installation --scope user
 gemini skills install https://github.com/Leo-alves2/skills.git --path skills/harness-documentation --scope user
 gemini skills install https://github.com/Leo-alves2/skills.git --path skills/security-audit --scope user
+gemini skills install https://github.com/Leo-alves2/skills.git --path skills/modern-web-guidance --scope user
+gemini skills install https://github.com/Leo-alves2/skills.git --path skills/chrome-extensions --scope user
 gemini skills list
 ```
 
@@ -61,6 +65,8 @@ hermes skills install Leo-alves2/skills/skills/skill-authoring
 hermes skills install Leo-alves2/skills/skills/skill-installation
 hermes skills install Leo-alves2/skills/skills/harness-documentation
 hermes skills install Leo-alves2/skills/skills/security-audit
+hermes skills install Leo-alves2/skills/skills/modern-web-guidance
+hermes skills install Leo-alves2/skills/skills/chrome-extensions
 hermes skills list
 ```
 
@@ -124,6 +130,18 @@ Framework oficial e defensivo da Cloudflare para auditoria de segurança e revis
 
 - **Integrada neste repositório**: Disponível diretamente em `skills/security-audit`.
 - **Repositório oficial**: `https://github.com/cloudflare/security-audit-skill`
+
+---
+
+### 5. [Google Chrome Modern Web Guidance](https://github.com/GoogleChrome/modern-web-guidance)
+Conjunto oficial mantido pelas equipes do Google Chrome, Microsoft Edge, Mozilla Firefox e MDN com boas práticas atualizadas da plataforma web (CSS moderno, APIs HTML/DOM, acessibilidade, performance, segurança, WebMCP e extensões Chrome Manifest V3).
+
+- **Integradas neste repositório**: Disponíveis diretamente em `skills/modern-web-guidance` e `skills/chrome-extensions`.
+- **Repositório oficial**: `https://github.com/GoogleChrome/modern-web-guidance` (licenças Apache-2.0 / CC-BY 4.0)
+- **Via CLI `skills`**:
+  ```sh
+  npx skills add GoogleChrome/modern-web-guidance -g --all
+  ```
 
 ---
 
